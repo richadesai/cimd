@@ -16,5 +16,5 @@
     "http://rainoie.okta1.com/devtools/api/v1/cimd-app",
     "https://web.auth.io/app/oauth2"
   ],
-  "token_endpoint_auth_method": "spiffe_jwt"
+  "token_endpoint_auth_method": "spiffe_x509"
 }
