@@ -2,7 +2,7 @@
   "client_id": "https://richadesai.github.io/cimd/spiffe-token-exchange-client-x509",
   "client_name": "SPIFFE Token Exchange CIMD Test Client For auth.io",
   "application_type": "web",
-  "spiffe_id": "spiffe://example.org/spiffe-token-exchange-client-x509",
+  "spiffe_id": "spiffe://example-x509.org/spiffe-token-exchange-client-x509",
   "spiffe_bundle_endpoint": "https://richadesai.github.io/cimd/spiffe-x509-keys-authio",
   "grant_types": [
     "authorization_code",
